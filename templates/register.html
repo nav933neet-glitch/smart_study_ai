@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Register</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='register.css') }}">
+     </head>
+    <body>
+
+        <form method="POST"> 
+        <h3>Create Account</h3>
+
+        <label>User name</label>
+        <input type="text" name="username" placeholder="Username" required>
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Email" required>
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Password" required>
+        <label>Confirm Password</label>
+        <input type="password" name="confirm_password" placeholder="Confirm Password" required>
+
+        <button type="submit">Register</button>
+        <p>Already have an account?</p>
+        <a href="/">Login</a>
+        </form>
+
+    </body>
+</html>
